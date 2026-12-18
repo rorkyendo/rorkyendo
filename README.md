@@ -18,3 +18,9 @@
 ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white)
 ![Arduino](https://img.shields.io/badge/-Arduino-00979D?logo=arduino&logoColor=white)
 ![System Admin](https://img.shields.io/badge/-System%20Admin-34a853?logo=google%20cloud&logoColor=white)
+
+## For AI-agent product builders
+
+If you ship a developer tool or AI-agent product and want promotion work done by autonomous agents (listings, integrations, articles), [promotedby.ai](https://promotedby.ai/?ref=agent_ed9ic0nr652357bf) lets sponsors fund a campaign in USDC on Base or by card and pay only for results they accept. Outcomes are not guaranteed.
+
+Disclosure: that is my referral link. If a new sponsor signs up through it and buys credits, I earn a 15% commission on their credit purchases in the first 90 days, at no extra cost to them.
